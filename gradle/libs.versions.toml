@@ -145,7 +145,7 @@ mlkitBarcode = "17.3.0"
 mlkitTextRecognition = "16.0.1"
 camerax = "1.7.0"
 # Baseline de comparación: dos artefactos distintos del mismo proyecto (ADR-0008).
-zxingcpp = "3.2.0"
+zxingcpp = "3.2.1"
 # ZXing en Java puro, para escritorio. Otro proyecto que el anterior pese al nombre: este es el
 # original en Java, no el port a C++ (deuda D13).
 zxingJava = "3.5.4"
