@@ -20,7 +20,7 @@
 # versión, así que se queda.
 kotlin = "2.5.0"
 #noinspection AndroidGradlePluginVersion
-agp = "9.4.1"
+agp = "9.5.3"
 #noinspection NewerVersionAvailable,GradleDependency
 composeMultiplatform = "1.13.0"
 # Las dos piezas de Compose que NO van a la versión del plugin. No es un descuido: es lo que
