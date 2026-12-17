@@ -13,7 +13,6 @@ import com.android.build.api.dsl.ManagedVirtualDevice
  */
 plugins {
     alias(libs.plugins.androidTest)
-    alias(libs.plugins.kotlinAndroid)
     alias(libs.plugins.baselineProfile)
 }
 
@@ -71,8 +70,10 @@ android {
     }
 }
 
-kotlin {
-    jvmToolchain(libs.versions.jvmTarget.get().toInt())
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(libs.versions.jvmTarget.get().toInt()))
+    }
 }
 
 baselineProfile {

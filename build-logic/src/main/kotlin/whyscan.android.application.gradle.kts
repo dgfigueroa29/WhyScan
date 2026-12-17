@@ -1,7 +1,6 @@
 /** Shell de aplicación Android. Solo lo usa `:androidApp`. */
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.compose")
     id("org.jetbrains.kotlin.plugin.compose")
 }
@@ -43,6 +42,8 @@ androidComponents {
     }
 }
 
-kotlin {
-    jvmToolchain(version("jvmTarget").toInt())
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(version("jvmTarget").toInt()))
+    }
 }
