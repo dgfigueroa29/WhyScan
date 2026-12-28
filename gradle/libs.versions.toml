@@ -148,7 +148,7 @@ camerax = "1.7.0"
 zxingcpp = "3.2.2"
 # ZXing en Java puro, para escritorio. Otro proyecto que el anterior pese al nombre: este es el
 # original en Java, no el port a C++ (deuda D13).
-zxingJava = "3.5.4"
+zxingJava = "3.6.0"
 
 [libraries]
 # Compose Multiplatform, con coordenadas explícitas.
